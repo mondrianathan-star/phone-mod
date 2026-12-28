@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pocketphone",
+  "version": "${version}",
+  "name": "PocketPhone",
+  "description": "An in-game phone with calls, camera and photo feed.",
+  "environment": "client",
+  "entrypoints": { "client": ["nl.nxthxn.phone.PhoneClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
